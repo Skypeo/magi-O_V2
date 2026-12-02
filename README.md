@@ -10,7 +10,7 @@ Objectif : **ultra-rapide**, moderne, et **gérable par la cliente** (ajout de r
 | **Astro 5** | Génère un site 100 % statique (HTML), quasi zéro JS → très rapide |
 | **Tailwind CSS 4** | Styles utilitaires, charte reprise de l'ancien site (vert sapin + corail) |
 | **Sanity** | CMS où la cliente ajoute ses réalisations (photo + texte) |
-| **Web3Forms** | Envoi du formulaire de contact (gratuit, sans serveur) |
+| **Resend** | Envoi du formulaire de contact (fonction Vercel `api/contact.mjs`) |
 
 Hébergement recommandé : **Cloudflare Pages** ou **Netlify** (gratuit).
 
@@ -37,14 +37,11 @@ public/images/           # Images reprises de l'ancien site
 studio/                  # CMS Sanity (interface cliente) — projet séparé
 ```
 
-## 1) Formulaire de contact (Web3Forms)
+## 1) Formulaire de contact (Resend)
 
-1. Aller sur [web3forms.com](https://web3forms.com), entrer l'email de réception (`magi.o.services@gmail.com`).
-2. Copier la **Access Key** reçue.
-3. La coller dans `.env` :
-   ```
-   PUBLIC_WEB3FORMS_KEY=la-cle-recue
-   ```
+Depuis le 02/12/2026, le formulaire poste sur la fonction Vercel `api/contact.mjs`, qui envoie par Resend.
+Variables du projet Vercel `magi-o-v2` : `RESEND_API_KEY`, `FORM_FROM`, `FORM_TO` (= `magi.o.services@gmail.com`),
+posées par `node scripts/formulaire.mjs` depuis le monorepo SKYPEO. Rien à mettre dans `.env`.
 
 ## 2) CMS des réalisations (Sanity)
 

@@ -8,7 +8,7 @@ site WordPress (magi-o.fr), mais réécrit en site statique ultra-performant et 
 ## Stack
 - **Astro 5** (site statique) + **Tailwind CSS 4** (`@tailwindcss/vite`)
 - **Sanity** (CMS des réalisations — dossier `studio/`)
-- **Web3Forms** (formulaire de contact, sans backend)
+- **Resend** (formulaire de contact, fonction Vercel `api/contact.mjs`, depuis le 02/12/2026 ; Web3Forms avant, clé jamais posée en production)
 - `@astrojs/sitemap` (sitemap), hébergement cible : Cloudflare Pages / Netlify
 
 ## Fichiers principaux
@@ -59,7 +59,7 @@ cd studio && npm run deploy   # déploie le CMS pour la cliente
 1. Tester studio localhost:3333 (ajouter une réalisation test)
 2. `cd studio && npm run deploy` (hostname `magi-o` → magi-o.sanity.studio)
 3. Inviter la cliente (Members, son Gmail) + CORS (API → CORS origins)
-4. Clé **Web3Forms** → `PUBLIC_WEB3FORMS_KEY` dans `.env`
+4. ~~Clé Web3Forms~~ : formulaire sur Resend, variables du projet Vercel
 5. Déployer site sur Cloudflare Pages/Netlify + webhook Sanity (auto-rebuild)
 6. Remplacer URLs Facebook/Instagram (placeholders) dans `src/consts.ts`
 
