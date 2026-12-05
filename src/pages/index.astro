@@ -23,7 +23,7 @@ import { SERVICES, VALUES, FAQ, CONTACT, SITE, REVIEWS, FICHE_GOOGLE } from '../
     <!-- Emblème Ø de marque en filigrane -->
     <Emblem class="-right-10 top-24 h-48 w-48 opacity-[0.06] lg:h-64 lg:w-64" motion="drift" rotate={-8} />
 
-    <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-6 pb-16 pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-24 lg:pt-24">
+    <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-6 pb-16 pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-24 lg:pt-24 [@media(min-width:1024px)_and_(max-height:800px)]:items-start [@media(min-width:1024px)_and_(max-height:800px)]:pb-16 [@media(min-width:1024px)_and_(max-height:800px)]:pt-16">
       <!-- Colonne texte -->
       <div>
         <p class="fade-up inline-flex items-center gap-2.5 text-sm font-semibold uppercase tracking-[0.18em] text-pine-600">
@@ -31,20 +31,20 @@ import { SERVICES, VALUES, FAQ, CONTACT, SITE, REVIEWS, FICHE_GOOGLE } from '../
           Installation · Détection · Réparation
         </p>
 
-        <h1 class="fade-up fade-up-1 mt-6 text-[1.55rem] font-bold leading-[1.15] tracking-tight text-ink sm:text-4xl sm:leading-[1.08] lg:text-[3rem]">
+        <h1 class="fade-up fade-up-1 mt-6 text-[1.55rem] font-bold leading-[1.15] tracking-tight text-ink sm:text-4xl sm:leading-[1.08] lg:text-[3rem] [@media(min-width:1024px)_and_(max-height:800px)]:mt-4 [@media(min-width:1024px)_and_(max-height:800px)]:text-[length:clamp(2rem,6.2svh,3rem)]">
           De la détection à la
           <Framed class="italic text-coral-500">réparation de fuite</Framed>,
           de la rénovation à l'installation neuve
         </h1>
 
-        <p class="fade-up fade-up-2 mt-7 max-w-xl text-lg leading-relaxed text-pine-700/80">
+        <p class="fade-up fade-up-2 mt-7 max-w-xl text-lg leading-relaxed text-pine-700/80 [@media(min-width:1024px)_and_(max-height:800px)]:mt-4">
           {SITE.name} maîtrise l'ensemble du métier de plombier-chauffagiste. Cette polyvalence nous
           permet d'optimiser chaque installation, pour un résultat
           <span class="font-semibold text-ink">qualitatif, propre et durable.</span>
           Plus de 10 ans d'expérience au service de votre confort, à {SITE.city} et dans le Haut-Rhin.
         </p>
 
-        <div class="fade-up fade-up-3 mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+        <div class="fade-up fade-up-3 mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4 [@media(min-width:1024px)_and_(max-height:800px)]:mt-6">
           <a
             href="/contact/"
             class="btn-sheen group inline-flex h-14 w-full items-center justify-center gap-2 rounded-pill bg-pine-900 px-7 text-base font-semibold text-white shadow-lg shadow-pine-900/20 transition hover:-translate-y-0.5 hover:bg-pine-800 sm:w-auto"
@@ -64,7 +64,7 @@ import { SERVICES, VALUES, FAQ, CONTACT, SITE, REVIEWS, FICHE_GOOGLE } from '../
         </div>
 
         <!-- Bandeau de réassurance -->
-        <div class="fade-up fade-up-3 mt-12 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-pine-100 pt-8">
+        <div class="fade-up fade-up-3 mt-12 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-pine-100 pt-8 [@media(min-width:1024px)_and_(max-height:800px)]:mt-8 [@media(min-width:1024px)_and_(max-height:800px)]:pt-6">
           {
             [
               { icon: 'droplet', big: 'Détection de pointe', small: 'pour la recherche de fuite' },
@@ -91,7 +91,7 @@ import { SERVICES, VALUES, FAQ, CONTACT, SITE, REVIEWS, FICHE_GOOGLE } from '../
           <img
             src="/images/MagiOPic-_1__11zon.webp"
             alt="Technicien MAGI O en détection de fuite à Colmar"
-            class="h-[420px] w-full object-cover object-center sm:h-[500px] lg:h-[560px]"
+            class="h-[420px] w-full object-cover object-center sm:h-[500px] lg:h-[560px] [@media(min-width:1024px)_and_(max-height:800px)]:h-[clamp(360px,calc(100svh-150px),560px)]"
             fetchpriority="high"
             width="600"
             height="800"
